@@ -1,0 +1,57 @@
+.card {
+  padding: 24px;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-l);
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 14px;
+  background-color: var(--color-surface-muted);
+  border: 1px solid transparent;
+  border-radius: var(--radius-m);
+}
+
+.input::placeholder {
+  color: var(--color-muted);
+}
+
+.input[aria-invalid="true"] {
+  background-color: var(--color-error-bg);
+  border-color: var(--color-error);
+}
+
+.textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.error {
+  font-size: 12px;
+  color: var(--color-error);
+}
