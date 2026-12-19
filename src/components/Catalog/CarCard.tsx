@@ -47,6 +47,7 @@ export default function CarCard({ car, priority = false }: CarCardProps) {
       <Link
         href={`/catalog/${car.id}`}
         target="_blank"
+        prefetch={false}
         rel="noopener noreferrer"
         className={`${buttonClassName("primary")} ${styles.button}`}
       >
