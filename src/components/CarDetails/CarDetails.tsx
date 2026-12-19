@@ -81,8 +81,8 @@ function InfoSection({ title, items }: { title: string; items: ListItem[] }) {
     <section className={styles.section}>
       <h2 className={styles.sectionTitle}>{title}</h2>
       <ul className={styles.list}>
-        {items.map(({ icon: Icon, text }) => (
-          <li key={text} className={styles.listItem}>
+        {items.map(({ icon: Icon, text }, index) => (
+          <li key={`${index}-${text}`} className={styles.listItem}>
             <Icon className={styles.listIcon} aria-hidden="true" />
             {text}
           </li>

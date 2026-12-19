@@ -38,8 +38,8 @@ export default function CarCard({ car, priority = false }: CarCardProps) {
         <p className={styles.price}>{formatPrice(car.rentalPrice)}</p>
       </div>
       <ul className={styles.details}>
-        {details.map((item) => (
-          <li key={item} className={styles.detail}>
+        {details.map((item, index) => (
+          <li key={`${index}-${item}`} className={styles.detail}>
             {item}
           </li>
         ))}
