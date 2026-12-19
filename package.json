@@ -1,0 +1,31 @@
+{
+  "name": "rental-car",
+  "version": "0.1.0",
+  "description": "RentalCar - a car rental catalog built with Next.js and TypeScript",
+  "author": "smoligor",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.9",
+    "axios": "^1.22.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-hot-toast": "^2.6.1",
+    "react-icons": "^5.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "prettier": "^3.10.3",
+    "typescript": "^5"
+  }
+}
