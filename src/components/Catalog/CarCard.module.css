@@ -1,0 +1,73 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  padding: 8px 8px 16px;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-l);
+}
+
+.imageWrapper {
+  position: relative;
+  aspect-ratio: 276 / 268;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+  background-color: var(--color-border);
+}
+
+.image {
+  object-fit: cover;
+}
+
+.titleRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 8px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.model {
+  color: var(--color-primary);
+}
+
+.price {
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 8px;
+  padding: 8px;
+  row-gap: 4px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: #4b5563;
+  background-color: var(--color-surface-muted);
+  border-radius: var(--radius-s);
+}
+
+.detail {
+  padding: 0 6px;
+  border-left: 1px solid var(--color-border);
+}
+
+.detail:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.button {
+  flex: none;
+  margin: auto 8px 0;
+}
